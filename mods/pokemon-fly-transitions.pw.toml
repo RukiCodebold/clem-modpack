@@ -1,13 +1,13 @@
 name = "Pokemon Fly Transitions"
-filename = "pokemon-fly-transitions-fabric-2.1.0.jar"
+filename = "pokemon-fly-transitions-fabric-2.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/wAMnR5GO/versions/xSLuEG2Q/pokemon-fly-transitions-fabric-2.1.0.jar"
+url = "https://cdn.modrinth.com/data/wAMnR5GO/versions/1hv2CTAi/pokemon-fly-transitions-fabric-2.2.1.jar"
 hash-format = "sha512"
-hash = "0734f620e31965f02074a0023d09f40a5760813bd5052510e717c059e68e3bcf7cb93a6a484621c25350b04e71ddfe6627e8fc46ebfeb5754943e8675567bd0c"
+hash = "71222e68af8fdc28d9606544f14b13a8d4deb42346e7356d56e323ed8b2ab9d2836609c1e8aea3c8a58b1b7fc4b02bb3ab100c418a19f26b01ed0268b9128876"
 
 [update]
 [update.modrinth]
 mod-id = "wAMnR5GO"
-version = "xSLuEG2Q"
+version = "1hv2CTAi"

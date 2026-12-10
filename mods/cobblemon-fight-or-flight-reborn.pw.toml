@@ -1,13 +1,13 @@
 name = "Cobblemon Fight or Flight Reborn"
-filename = "fightorflight-fabric-0.11.3.jar"
+filename = "fightorflight-fabric-0.11.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cTdIg5HZ/versions/FALL8mct/fightorflight-fabric-0.11.3.jar"
+url = "https://cdn.modrinth.com/data/cTdIg5HZ/versions/5naP3DEQ/fightorflight-fabric-0.11.4.jar"
 hash-format = "sha512"
-hash = "0e4deaae7d5b2f89afa83a4cd6e30295f7a4a8314dfaf5c5fd6b13b8bd0df0a77f20e67970b5a853e51d3e42b6e5cb5e0b02a7ff98a78868c81fec832c863ce1"
+hash = "b4c57bf3984be6fb2b8f8ee458c10697215810356c147d5bfccc10a3a2b324212aa2bfec11b3e3abdec7d216a3858b394e6a6418cd2f65ae5699da133525fd25"
 
 [update]
 [update.modrinth]
 mod-id = "cTdIg5HZ"
-version = "FALL8mct"
+version = "5naP3DEQ"
