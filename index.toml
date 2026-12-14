@@ -987,8 +987,8 @@ hash = "3a6c793d01318222e258dc2f1cdee5fbeba19cb4151bb410bc9147ad7b56df3e"
 metafile = true
 
 [[files]]
-file = "mods/pokemon-forms-1.11.5.jar"
-hash = "eb6aae4d29fe6738cd5160db01be5d5573c2b86c5bbeb2a27424b7a41ba145b2"
+file = "mods/pokemon-forms-1.11.6.jar"
+hash = "f5f89a8641070c48a8f48d582a5c11c4610e87b32356f19f28d5c2137dace65d"
 
 [[files]]
 file = "mods/polymer.pw.toml"
