@@ -422,8 +422,8 @@ hash = "6d511d91e17e09d36b0b0c7065b07eb604146bc9f3df0fbc932948aaf33aa440"
 metafile = true
 
 [[files]]
-file = "mods/clem-crystals-1.2.0.jar"
-hash = "be534fba6c3cddd7905330697646bb60d97d212431c5ed356c0cebcc5253e84b"
+file = "mods/clem-crystals-1.3.2.jar"
+hash = "26016f739cbb07f582b2ab6c24de42e072671c06ef175125def17ec780ff4ad4"
 
 [[files]]
 file = "mods/clem-fishing-2.6.0.jar"
@@ -450,8 +450,8 @@ file = "mods/clem-photo-contest-1.7.1.jar"
 hash = "64837370b21ea37bfce6e448d3b841827a373701253cc9d4e14e8702444a7503"
 
 [[files]]
-file = "mods/clem-skins-1.4.2.jar"
-hash = "00d64085f04077a1ed992c30b17aaf02372909ca89af8e788d58b0e8d6b7aae5"
+file = "mods/clem-skins-1.6.3.jar"
+hash = "2bd1f1154db00688603fbd5c718de5dae9aaf38d7c903214c4aa8cb39b57d519"
 
 [[files]]
 file = "mods/clem-tunes-1.0.5.jar"
