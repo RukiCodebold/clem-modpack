@@ -430,8 +430,8 @@ file = "mods/clem-fishing-2.6.0.jar"
 hash = "94962860aa9063cdc24ec2b3c3038588d552ad1275abb4675559f4819b8e43b0"
 
 [[files]]
-file = "mods/clem-handbook-1.4.0.jar"
-hash = "b7c4bceae141df2dca62baf0f29d20e8c2e1cf0a2c69ed15412e18ef5b8b1318"
+file = "mods/clem-handbook-1.5.0.jar"
+hash = "cebba5bfd0118669a21d81c61ba1842093fc775ba8c003691e10f8c83d480503"
 
 [[files]]
 file = "mods/clem-hud-1.14.0.jar"
