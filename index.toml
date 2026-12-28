@@ -426,12 +426,16 @@ file = "mods/clem-crystals-1.3.2.jar"
 hash = "26016f739cbb07f582b2ab6c24de42e072671c06ef175125def17ec780ff4ad4"
 
 [[files]]
+file = "mods/clem-dialogue-1.0.3.jar"
+hash = "4bbf7644ff370aaf841b3599bd0514196e436a581e098a56dddd5b21fc0feba2"
+
+[[files]]
 file = "mods/clem-fishing-2.6.0.jar"
 hash = "94962860aa9063cdc24ec2b3c3038588d552ad1275abb4675559f4819b8e43b0"
 
 [[files]]
-file = "mods/clem-handbook-1.5.0.jar"
-hash = "cebba5bfd0118669a21d81c61ba1842093fc775ba8c003691e10f8c83d480503"
+file = "mods/clem-handbook-1.6.0.jar"
+hash = "a0ca57c445f60d0197dac40e2d95398d7316add9e411bfe1cfcd9cb27a172778"
 
 [[files]]
 file = "mods/clem-hud-1.14.0.jar"
@@ -448,6 +452,10 @@ hash = "9327319786a22ed7a278c832cf39ea95598facdf4622222f6e4a96b29295aea1"
 [[files]]
 file = "mods/clem-photo-contest-1.7.1.jar"
 hash = "64837370b21ea37bfce6e448d3b841827a373701253cc9d4e14e8702444a7503"
+
+[[files]]
+file = "mods/clem-rebirth-1.1.11.jar"
+hash = "c47dd2eb30efddf415bb99ba58d1011dde7069237932fb97243e3d452dfb8d1c"
 
 [[files]]
 file = "mods/clem-skins-1.6.4.jar"
