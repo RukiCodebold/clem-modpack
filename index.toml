@@ -438,8 +438,8 @@ file = "mods/clem-handbook-1.6.0.jar"
 hash = "a0ca57c445f60d0197dac40e2d95398d7316add9e411bfe1cfcd9cb27a172778"
 
 [[files]]
-file = "mods/clem-hud-1.14.0.jar"
-hash = "5f6d91313908c35d54ceb0c57eb7cacba83b4e43f335a28e574dfdb7b7d5129e"
+file = "mods/clem-hud-1.14.1.jar"
+hash = "c5f3a78609d8140dd4532f6341d12d87f8c824eeaf5622caa64ee2b2023e585a"
 
 [[files]]
 file = "mods/clem-jukebox-style-1.0.0.jar"
@@ -458,8 +458,8 @@ file = "mods/clem-rebirth-1.2.0.jar"
 hash = "87938f635fa435be14f7f5e449226f11841ec2bd77ebb46c68a57853ba92374d"
 
 [[files]]
-file = "mods/clem-skins-1.6.4.jar"
-hash = "70debfaf1a862cb9327ed437cade752c389ee24179fec3db1939820d606f8a97"
+file = "mods/clem-skins-1.6.6.jar"
+hash = "83fb1f9af7d80249f0ef44011c5260e42a1826c4bebfdf99a8934292d02336e7"
 
 [[files]]
 file = "mods/clem-tunes-1.0.5.jar"
