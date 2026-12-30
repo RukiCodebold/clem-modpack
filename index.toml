@@ -393,7 +393,7 @@ metafile = true
 
 [[files]]
 file = "mods/chalk-mod.pw.toml"
-hash = "6d478d03cfecba4f733e2c8889694ea322d1cce98c0d133794a15b300eba155a"
+hash = "a6dc007f804f9c63ec41da19b03735d4bbc44ed9118d5a814b0392aeb819a550"
 metafile = true
 
 [[files]]
