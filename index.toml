@@ -397,11 +397,6 @@ hash = "a6dc007f804f9c63ec41da19b03735d4bbc44ed9118d5a814b0392aeb819a550"
 metafile = true
 
 [[files]]
-file = "mods/chalk.pw.toml"
-hash = "29a90ec598079873af005a152123b17fdf81323b06640f73a25c8e2663b91cf6"
-metafile = true
-
-[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "a7faedd780506d58d9fa55fe021055d40400e19b53bb3c34950023b6d05e003b"
 metafile = true
