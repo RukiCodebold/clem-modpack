@@ -1,13 +1,13 @@
 name = "Advanced Loot Info (ALI)"
-filename = "AdvancedLootInfo-fabric-1.21.1-2.6.0.jar"
+filename = "AdvancedLootInfo-fabric-1.21.1-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PEPVViac/versions/6xdyj5zk/AdvancedLootInfo-fabric-1.21.1-2.6.0.jar"
+url = "https://cdn.modrinth.com/data/PEPVViac/versions/4o8bxZMn/AdvancedLootInfo-fabric-1.21.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "ffdc582b6b9154e92ccbef0d34725b6f40a0fc395a512494ce94d356023fe5f9e87c93989cf5eecc8092660544cb109ef4f60fe7a3a1b227b54a5345f5f55f07"
+hash = "3723c72ba01d9788b9583fd78b50462d5f52e8845df869b0174bf07478df9371ba2e6181cb59d5c3672d107793ed9ea194e265c61ae6f12860ab96ab30156758"
 
 [update]
 [update.modrinth]
 mod-id = "PEPVViac"
-version = "6xdyj5zk"
+version = "4o8bxZMn"

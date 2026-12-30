@@ -273,12 +273,12 @@ metafile = true
 
 [[files]]
 file = "mods/advanced-core-info.pw.toml"
-hash = "5f0824da51eaf7d8d8fac9c85daae91c36b281e215333bd3583a988ac45bbd5a"
+hash = "8f91dfa7ad3c5a268a9494f348320cef6e408ce8799fa5b505c3c952c22d1626"
 metafile = true
 
 [[files]]
 file = "mods/advanced-loot-info.pw.toml"
-hash = "616a8f79217a5dee3dff877d6a2ef8e3ba5171d0fb0883e23a374ca5f2f8ed14"
+hash = "30bac4fe9049ef79d5bdb2efd1e4dbd029fa01c77725bff7db02fb6edb95b25c"
 metafile = true
 
 [[files]]
@@ -323,7 +323,7 @@ metafile = true
 
 [[files]]
 file = "mods/asymmetric-battles-api.pw.toml"
-hash = "cd96cb41d8a85b9ad587f9875bedfe361fcde7910440db929e1d19bd52e54211"
+hash = "b81f2775c61e2edd41fb6583d693caa872a3630c1876ea1f081a41a3c89260c0"
 metafile = true
 
 [[files]]
@@ -397,8 +397,13 @@ hash = "6d478d03cfecba4f733e2c8889694ea322d1cce98c0d133794a15b300eba155a"
 metafile = true
 
 [[files]]
+file = "mods/chalk.pw.toml"
+hash = "29a90ec598079873af005a152123b17fdf81323b06640f73a25c8e2663b91cf6"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "5d0697933c7714e41fc1fafaaff08ddf0ad58c9c5426fb5fdb5688779582d84f"
+hash = "a7faedd780506d58d9fa55fe021055d40400e19b53bb3c34950023b6d05e003b"
 metafile = true
 
 [[files]]
@@ -454,12 +459,12 @@ file = "mods/clem-photo-contest-1.7.1.jar"
 hash = "64837370b21ea37bfce6e448d3b841827a373701253cc9d4e14e8702444a7503"
 
 [[files]]
-file = "mods/clem-rebirth-1.2.1.jar"
-hash = "c8d6ab84798f8f38d7c7a076f9dc43eabbc0515f913ffe40b429aaebbbafbfcc"
+file = "mods/clem-rebirth-1.2.2.jar"
+hash = "ed60c1c1658643ff88a39536c633618ce47d6b6426f559518d72a193cdeb8f70"
 
 [[files]]
-file = "mods/clem-skins-1.6.6.jar"
-hash = "83fb1f9af7d80249f0ef44011c5260e42a1826c4bebfdf99a8934292d02336e7"
+file = "mods/clem-skins-1.6.7.jar"
+hash = "5f34865aced5d24d748378923e65ba5254dce305586f9300c4d22c40133b240c"
 
 [[files]]
 file = "mods/clem-tunes-1.0.5.jar"
@@ -471,7 +476,7 @@ hash = "89c18bd0702bc5779998253f9d688d6aed68c5caf2b3fb13b4eb014b385f6a1f"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
+hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
 
 [[files]]
@@ -515,12 +520,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-fight-or-flight-reborn.pw.toml"
-hash = "33d324a73bc4e5d6d809725f0ca6e9ba594bc5e2e760d32ba038db5c5cfadb00"
+hash = "938331aec96aa3cd2fbe2256f434a664926a2f17f2fd4065196eda372c0a9c3a"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-incubator.pw.toml"
-hash = "57b40b4527fcf1b1ea7bb458dc502df7a4b08e900fbf1b374192d034d0219079"
+hash = "6290146387c13cf86aee03a7f2659f29596509d44ce179004c3a9a48b8f3ee5e"
 metafile = true
 
 [[files]]
@@ -540,12 +545,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-pokenav.pw.toml"
-hash = "8346b9e98280614fa99abe960ceca39602f9b94f664fa969636ec209f03c3344"
+hash = "ddaff70bffd36a1edc28076b120e23802ea79a6c1460b01a56c13c103af5844a"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-recobbled-advanced-trainer-ai.pw.toml"
-hash = "e544dfdf18b83cf8838c1eb3c08781c1c6dd35dcba936cded3132d43e7730ead"
+hash = "5d48bce3574dd894906c2f00c354f396a2febf76af5dc7d9a245e3e76d432d68"
 metafile = true
 
 [[files]]
@@ -555,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-tim-core.pw.toml"
-hash = "ae7e1c76ffda4a7e1a081a62adb26fcfdfd3ce4fe65f12e13b330406aed05ec5"
+hash = "720d566f93a671c03994d9815afde4d86828c086a9bc849a38ea310e9c2916f3"
 metafile = true
 
 [[files]]
@@ -570,7 +575,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemonraiddens.pw.toml"
-hash = "77e00dece058fb931ea96f0c855eb87114bca95de6a09dc6519fcc9f6b0c733c"
+hash = "1ca3dc52801c84b73b6ecd3dc5ddbe2c38d142c8f177bda2b0b4040e9f9518bc"
 metafile = true
 
 [[files]]
@@ -589,7 +594,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "79364ca2266cc5b35ac30be5d4ed2b1c80fa91f8120170121c826eb6b33e13d6"
+hash = "6b399f034ad4b237dd166fe0325d1947476ef4e878a4ac2c0d77cde5bb1f7484"
 metafile = true
 
 [[files]]
@@ -658,7 +663,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "74b63a6b640e25454b39735ded338f11946df6e8614b1aebbbf1d49a94387526"
+hash = "fec02822084ec2ccfca49958a9e425f4b060e53648af7170bf790a4c62b289a2"
 metafile = true
 
 [[files]]
@@ -668,7 +673,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "eb13ccf27073f311dd28581fc6681a060fda53f6d7359805f0a01e81955dedcd"
+hash = "8651c22a2704dca3eb22bcbf23af6ee5d9da0e115311fa21ffabe955abdced83"
 metafile = true
 
 [[files]]
@@ -874,12 +879,12 @@ hash = "f9b097a860bd5c1d94cf847ea6cdf3946d2283641f821b03ad66afeda393e5d0"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "57427c1127ff3e614c51db3aeb43f826bf51d2d3f71ee9248670f7df060168cb"
+hash = "088b085e10d07faa00102147c3eb0fd9c05a02dad7b799de228661a8ded0508d"
 metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "1d050a30412c6c7cb26b622b598b4211454116fb200a99425ba9440a167e9ec9"
+hash = "2fe9c6f2966d25cce9f14c692fe62cf26f34d528a4bd8c519a2dd56d85ae584f"
 metafile = true
 
 [[files]]
@@ -899,7 +904,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "234e8d9672ace474e6232d2467430f5b9868c1ad2a16abbe24931621d434e537"
+hash = "b8ffbb10af594fa6a4e682c739d80492990ec4063585df89a5c52592e721a1b9"
 metafile = true
 
 [[files]]
@@ -1020,7 +1025,7 @@ metafile = true
 
 [[files]]
 file = "mods/rctmod.pw.toml"
-hash = "321b6bb2cb567a6c7750ddd44c293a87bcc3e756df63cf6dba44d0c401b8bc8d"
+hash = "a70429c5e0a2b7ce0a7e194f088af8a4b324f4a10391c7f729ea5916d58658f9"
 metafile = true
 
 [[files]]
@@ -1045,7 +1050,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "e87d8d41e34f2ea2f4b3a38687d907af75c35344277b51e89f313bd72c66921c"
+hash = "d408437530ea972064150092f04018da802a8f8e22d6d047ea8451d63d9a8ed1"
 metafile = true
 
 [[files]]
@@ -1134,7 +1139,7 @@ metafile = true
 
 [[files]]
 file = "mods/soundscape.pw.toml"
-hash = "08780292ed012e8360ac927ae92baac6a24248c035ebd89dc21cbdf8924558eb"
+hash = "09d477efc89ef05134c856aad5b4378267e50a421ec38afb416f3eab1a83de62"
 metafile = true
 
 [[files]]
@@ -1149,7 +1154,7 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "82c2312676126d67c37523a39efa5113e5e5378b011a06075d8e9c57fcb9b93d"
+hash = "33c4e3b17a9a529cea4b798d2e5bb1454752843ae218a13c11c49c04d996520f"
 metafile = true
 
 [[files]]
@@ -1258,7 +1263,7 @@ metafile = true
 
 [[files]]
 file = "mods/xaeroplus.pw.toml"
-hash = "0a5374513c329a069726abc5b62df0479ebb0f5e89f6a2d76f8df9c8876275a3"
+hash = "a5ae9a7cfe4c5bac69a0ca290842e3a9ba2e8cc7ef1f5d0e25dbd64e453d69a5"
 metafile = true
 
 [[files]]

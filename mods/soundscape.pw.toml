@@ -1,13 +1,13 @@
 name = "Soundscape"
-filename = "soundscape-fabric-2.5+mc1.21.1.jar"
+filename = "soundscape-fabric-2.6+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Xd4mySVx/versions/PpGgDHUl/soundscape-fabric-2.5%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Xd4mySVx/versions/L1OgG0MC/soundscape-fabric-2.6%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "a65cfbead55092e42c52a0cf03f3698fb13751d83332a22e2a70992d734295517a5e8d6c58994cd7ab7e6b2f3ea2911f5c8a888f52d704d86197f1794491a59f"
+hash = "590cf5139eaa5de322364f8a3b68de8160de2b6286f7c5fc8487c88a6b113f510e3bed56f22aaa5f16110d6210a21727c53e08a610f06cf14ea1a75ef1e63562"
 
 [update]
 [update.modrinth]
 mod-id = "Xd4mySVx"
-version = "PpGgDHUl"
+version = "L1OgG0MC"

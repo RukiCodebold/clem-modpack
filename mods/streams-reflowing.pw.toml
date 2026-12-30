@@ -1,13 +1,13 @@
 name = "Streams Reflowing"
-filename = "StreamsReflowing-1.21.1-fabric-2.17.5.jar"
+filename = "StreamsReflowing-1.21.1-fabric-3.0.0-pre358.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/rF5gb89d/StreamsReflowing-1.21.1-fabric-2.17.5.jar"
+url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/IAQyBVNX/StreamsReflowing-1.21.1-fabric-3.0.0-pre358.jar"
 hash-format = "sha512"
-hash = "9764c09e88286a1aa3e5887db7adf669be1b03f1fcbec898d657ed85d5476fc8b027adbd76e98d4c0e7612760faccc0d04e95bd51db62929ad0de7d28219abd9"
+hash = "2441d06c0eee2fd5846b0825c28b27a2c1a00e25fe5c20c73202dbdb6ae9edd9111bbeafb744853cc98ffa1300a6e4f84f0ef04b5d8ca52358abd1fcebb03b8a"
 
 [update]
 [update.modrinth]
 mod-id = "oLS8HdJ1"
-version = "rF5gb89d"
+version = "IAQyBVNX"
